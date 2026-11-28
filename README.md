@@ -11,7 +11,7 @@ Enter a customer's details and instantly see which segment they belong to and wh
 ![Type](https://img.shields.io/badge/Unsupervised-Clustering-8A2BE2)
 ![Segments](https://img.shields.io/badge/Segments-4-brightgreen)
 
-### 🔗 [Live Demo → YOUR-APP-LINK.streamlit.app](https://YOUR-APP-LINK.streamlit.app)
+### 🔗 [Live Demo → YOUR-APP-LINK.streamlit.app](https://smartcart-customer-segmentation-ml-usl.streamlit.app/)
 
 </div>
 
