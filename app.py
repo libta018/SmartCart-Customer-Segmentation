@@ -20,19 +20,32 @@ def load():
 
 scaler, pca, clf, feature_cols, REF_DATE, profile = load()
 
-# Persona har cluster id ke liye (notebook ke Cluster Summary se). Retrain karne par
-# cluster_profile.csv dekhkar yeh dict update karna.
-SEGMENTS = {
-    0: ("💎 Premium Couples", "Partner ke saath, high income, high spend (~1,030).",
-        "Loyalty rewards, catalog + premium offers, cross-sell."),
-    1: ("🧍 Budget Solo Browsers", "Akele, low income, low spend (~163), website par sabse zyada (6.7 visits/month).",
-        "Web discounts aur deal alerts, entry-level bundles."),
-    2: ("🏠 Budget Households", "Partner + bachche, low spend (~125), sabse kam campaign response (5%).",
-        "Value packs, family offers; heavy marketing avoid karo."),
-    3: ("👑 High-Value Solos", "Akele, high income, sabse zyada spend (~1,177), campaign response 32%.",
-        "VIP treatment, early access, retention priority."),
+# Segment ke naam cluster id se nahi, profile ke numbers se tay hote hain
+# (Living_With + spending). Isliye retrain karne par cluster ids badal bhi jaayein to naam sahi rahenge.
+PERSONAS = {
+    ("Partner", "High"): ("💎 Premium Couples", "#ef4444", "Loyalty rewards, catalog + premium offers, cross-sell."),
+    ("Alone", "Low"): ("🧍 Budget Solo Browsers", "#3b82f6", "Web discounts aur deal alerts, entry-level bundles."),
+    ("Partner", "Low"): ("🏠 Budget Households", "#eab308", "Value packs, family offers; heavy marketing avoid karo."),
+    ("Alone", "High"): ("👑 High-Value Solos", "#22c55e", "VIP treatment, early access, retention priority."),
 }
-COLORS = {0: "#ef4444", 1: "#3b82f6", 2: "#eab308", 3: "#22c55e"}
+
+
+def build_segments(prof):
+    thr = prof["Total_Spending"].median()
+    seg, col = {}, {}
+    for k, p in prof.iterrows():
+        live = "Alone" if p["Living_With_Alone"] > 0.5 else "Partner"
+        lvl = "High" if p["Total_Spending"] > thr else "Low"
+        name, color, action = PERSONAS[(live, lvl)]
+        who = "Akele" if live == "Alone" else "Partner ke saath"
+        desc = (f"{who}, income ~{p['Income']:,.0f}, spend ~{p['Total_Spending']:,.0f}, "
+                f"web visits {p['NumWebVisitsMonth']:.1f}/month, campaign response {p['Response']:.0%}.")
+        seg[int(k)] = (name, desc, action)
+        col[int(k)] = color
+    return seg, col
+
+
+SEGMENTS, COLORS = build_segments(profile)
 EDU_MAP = {"Basic": "Undergraduate", "2n Cycle": "Undergraduate", "Graduation": "Graduate",
            "Master": "Postgraduate", "PhD": "Postgraduate"}
 LIVE_MAP = {"Married": "Partner", "Together": "Partner", "Single": "Alone", "Divorced": "Alone",

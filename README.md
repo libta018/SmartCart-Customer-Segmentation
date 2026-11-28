@@ -40,7 +40,7 @@ SmartCart is a growing e-commerce platform with customers in many countries. Tod
 | 🌐 PCA (3 components) | **45%** of variance (23.2% + 11.4% + 10.4%) |
 | 🤖 Algorithm | Agglomerative Clustering (Ward linkage) |
 
-> **Biggest finding:** just **2 of the 4 segments (49.8% of customers) generate about 88% of total spending.**
+> **Biggest finding:** just **2 of the 4 segments (50.6% of customers) generate about 89% of total spending.**
 
 ---
 
@@ -48,26 +48,26 @@ SmartCart is a growing e-commerce platform with customers in many countries. Tod
 
 | | Segment | Customers | Avg Income | Avg Spend | Campaign Response | Web Visits / month |
 |:-:|---|---:|---:|---:|---:|---:|
-| 0 | 💎 **Premium Couples** | 753 (33.7%) | 67,066 | 1,030 | 16.3% | 4.3 |
-| 1 | 🧍 **Budget Solo Browsers** | 438 (19.6%) | 36,695 | 163 | 13.9% | 6.7 |
-| 2 | 🏠 **Budget Households** | 686 (30.7%) | 35,408 | 125 | 5.1% | 6.4 |
-| 3 | 👑 **High-Value Solos** | 359 (16.1%) | 70,482 | 1,177 | **32.0%** | 3.7 |
+| 0 | 💎 **Premium Couples** | 779 (34.8%) | 66,690 | 1,011 | 15.8% | 4.2 |
+| 1 | 🧍 **Budget Solo Browsers** | 444 (19.9%) | 36,960 | 166 | 14.2% | 6.7 |
+| 2 | 👑 **High-Value Solos** | 353 (15.8%) | 70,723 | 1,190 | **32.0%** | 3.7 |
+| 3 | 🏠 **Budget Households** | 660 (29.5%) | 34,604 | 112 | 5.3% | 6.5 |
 
 ### What the numbers say
 
-- 👑 **High-Value Solos** are only **16%** of customers but spend the most per head (**1,177**) and respond to campaigns **6× more** than Budget Households (32.0% vs 5.1%). → *Retention and VIP offers pay off here.*
-- 💎 **Premium Couples** are the largest high-spend group (**753** customers, avg spend **1,030**). → *Loyalty rewards, catalog and premium cross-sell.*
-- 🧍 **Budget Solo Browsers** visit the website the most (**6.7 / month**) but spend only **163**. → *Web discounts and deal alerts can convert browsers into buyers.*
-- 🏠 **Budget Households** have the lowest response (**5.1%**) and spend (**125**), with more children at home (**1.24**). → *Avoid heavy campaigns; use value packs.*
+- 👑 **High-Value Solos** are only **16%** of customers but spend the most per head (**1,190**) and respond to campaigns **6× more** than Budget Households (32.0% vs 5.3%). → *Retention and VIP offers pay off here.*
+- 💎 **Premium Couples** are the largest high-spend group (**779** customers, avg spend **1,011**). → *Loyalty rewards, catalog and premium cross-sell.*
+- 🧍 **Budget Solo Browsers** visit the website the most (**6.7 / month**) but spend only **166**. → *Web discounts and deal alerts can convert browsers into buyers.*
+- 🏠 **Budget Households** have the lowest response (**5.3%**) and spend (**112**), with more children at home (**1.27**). → *Avoid heavy campaigns; use value packs.*
 
 ### Share of customers vs share of spending
 
 | Segment | % of customers | ≈ % of total spending |
 |---|---:|---:|
-| 💎 Premium Couples | 33.7% | **57%** |
-| 👑 High-Value Solos | 16.1% | **31%** |
-| 🏠 Budget Households | 30.7% | 6% |
-| 🧍 Budget Solo Browsers | 19.6% | 5% |
+| 💎 Premium Couples | 34.8% | **58%** |
+| 👑 High-Value Solos | 15.8% | **31%** |
+| 🏠 Budget Households | 29.5% | 5% |
+| 🧍 Budget Solo Browsers | 19.9% | 5% |
 
 ---
 
